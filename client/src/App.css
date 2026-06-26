@@ -1,0 +1,369 @@
+.container {
+     padding: 30px;
+      font-family: sans-serif;
+       max-Width: 500px;
+        margin: 0 auto ;
+}
+
+.form {
+    margin: 20px 0;
+    padding: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.btn-guardar {
+width: 100%;
+padding: 10px;
+background: #007bff;
+color: white;
+border: none;
+border-radius: 3px;
+cursor: pointer;
+}
+.error {
+     color: red;
+      font-size: 12px;
+}
+
+.ul {
+     padding-left: 20px 
+}
+
+
+.btn-borrar {
+  background: #dc3545; /* Rojo */
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-left: 15px;
+  font-size: 12px;
+  transition: background 0.2s;
+}
+
+.btn-borrar:hover {
+  background: #bd2130; /* Rojo más oscuro al pasar el mouse */
+}
+
+/* Para alinear el texto del gasto y el botón en la misma línea */
+.li  {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 0;
+  border-bottom: 1px solid #eee;
+}
+
+/* Tarjeta del Totalizador */
+.tarjeta-total {
+  background: #f8f9fa;
+  color: #28a745;
+  border-left: 5px solid #28a745; /* Verde éxito */
+  padding: 20px;
+  border-radius: 8px;
+  margin: 20px 0;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.tarjeta-total h3 {
+  margin: 0;
+  color: #6c757d;
+  font-weight: bold;
+  font-size: 16px;
+  text-transform: uppercase;
+}
+
+.tarjeta-total .monto-total {
+  margin: 0;
+  font-size: 28px;
+  color: #28a745;
+  font-weight: bold;
+}
+
+/* Contenedor principal que limita el ancho y centra la app */
+.dashboard-container {
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 20px;
+}
+.dasboard-container__data {
+  display: flex;
+  justify-content: space-around;
+}
+.container-gastos {
+  border: 1px solid #ccc;
+  padding: 20px;
+  font-family: sans-serif;
+  
+}
+.container-ingresos {
+ border: 1px solid #ccc;
+  padding: 20px;
+  font-family: sans-serif;
+  
+}
+/* La fila de arriba para los totales */
+
+.fila-totales-principal {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 4 tarjetas del mismo tamaño */
+  gap: 20px;
+  margin-bottom: 30px;
+}
+.fila-totales {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.fila-totales > div {
+  flex: 1; /* Hace que las dos tarjetas tengan exactamente el mismo ancho */
+  margin: 0; /* Limpiamos el margen viejo */
+}
+
+/* La fila de abajo que divide en 2 columnas */
+.fila-modulos {
+  display: flex;
+  gap: 40px; /* Espacio cómodo entre las dos columnas */
+  align-items: flex-start;
+}
+
+/* Cada columna (Hormiga y Suscripciones) toma el 50% */
+.columna-modulo {
+  flex: 1;
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+}
+
+/* Tarjeta del Gran Total General */
+.tarjeta-gran-total {
+  background: #f8f9fa;
+  border-left: 5px solid #6f42c1; /* Color Violeta/Púrpura para destacar */
+  padding: 20px;
+  border-radius: 8px;
+  margin: 0;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.tarjeta-gran-total h3 {
+  margin: 0;
+  color: #6c757d;
+  font-size: 16px;
+  text-transform: uppercase;
+}
+
+.tarjeta-gran-total .monto-gran-total {
+  margin: 0;
+  font-size: 28px;
+  color: #6f42c1; /* Texto violeta */
+  font-weight: bold;
+}
+
+/* Tarjeta de Balance Neto */
+.tarjeta-balance {
+  background: #f8f9fa;
+  padding: 20px;
+  border-radius: 8px;
+  margin: 0;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: border-color 0.3s ease;
+}
+
+/* Clases dinámicas que inyectaremos desde React */
+.tarjeta-balance.positivo {
+  border-left: 5px solid #28a745; /* Verde */
+}
+
+.tarjeta-balance.negativo {
+  border-left: 5px solid #dc3545; /* Rojo */
+}
+
+.tarjeta-balance h3 {
+  margin: 0;
+  color: #6c757d;
+  font-size: 16px;
+  text-transform: uppercase;
+}
+
+.monto-balance {
+  margin: 0;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.monto-balance.positivo {
+  color: #28a745;
+}
+
+.monto-balance.negativo {
+  color: #dc3545;
+}
+
+/* Barra de filtros */
+.barra-filtros {
+  background: #f1f3f5;
+  padding: 12px;
+  border-radius: 6px;
+  margin: 15px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.barra-filtros h4 {
+  margin: 0;
+  font-size: 14px;
+  color: #495057;
+}
+
+.input-filtro {
+  padding: 6px 10px;
+  border: 1px solid #ced4da;
+  border-radius: 4px;
+  font-size: 13px;
+}
+
+.rango-fechas {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.rango-fechas input {
+  flex: 1;
+}
+
+/* 🔥 LA SOLUCIÓN AL PROBLEMA DEL LARGO DE LA LISTA */
+.contenedor-lista-scroll {
+  max-height: 250px; /* Alto máximo fijo */
+  overflow-y: auto;  /* Si supera los 250px, mete scroll para abajo automáticamente */
+  padding-right: 5px;
+}
+
+/* Estilo opcional para que la barra de scroll se vea más fina y moderna */
+.contenedor-lista-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+.contenedor-lista-scroll::-webkit-scrollbar-thumb {
+  background-color: #adb5bd;
+  border-radius: 4px;
+}
+
+/* ============================
+   RESPONSIVE - MOBILE FIRST
+   Breakpoint: 768px
+   ============================ */
+
+/* Por defecto (desktop): tabs ocultos, mobile-only oculto */
+.tabs-mobile  { display: none; }
+.mobile-only  { display: none; }
+.desktop-only { display: flex; }
+
+.seccion-titulo {
+  font-size: 18px;
+  margin-bottom: 10px;
+  color: #495057;
+  padding-left: 5px;
+}
+
+@media (max-width: 768px) {
+
+  /* Ocultamos el layout desktop y mostramos el mobile */
+  .desktop-only { display: none; }
+  .mobile-only  { display: block; }
+
+  /* Header más compacto */
+  .dashboard-container {
+    padding: 12px;
+  }
+
+  .dashboard-container h1 {
+    font-size: 20px;
+  }
+
+  /* Tarjetas de totales: 2 columnas en mobile en vez de 4 */
+  .fila-totales-principal {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+
+  /* Tarjetas más compactas */
+  .tarjeta-total,
+  .tarjeta-balance,
+  .tarjeta-total-suscripciones {
+    padding: 12px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+    margin: 0;
+  }
+
+  .tarjeta-total h3,
+  .tarjeta-balance h3,
+  .tarjeta-total-suscripciones h3 {
+    font-size: 11px;
+  }
+
+  .monto-total,
+  .monto-balance,
+  .monto-total-fijo {
+    font-size: 18px !important;
+  }
+
+  /* Sección histórico: 1 columna */
+  .historico-section {
+    grid-template-columns: 1fr;
+    background: #f8f9fa;
+    padding: 12px;
+    border-radius: 8px;
+    box-shadow: inset 0 1px 3px rgba(0,0,0,0.05);
+  }
+
+  /* ── TABS ── */
+  .tabs-mobile {
+    display: flex;
+    border-bottom: 2px solid #dee2e6;
+    margin-bottom: 16px;
+  }
+
+  .tab-btn {
+    flex: 1;
+    padding: 10px 0;
+    background: none;
+    border: none;
+    border-bottom: 3px solid transparent;
+    margin-bottom: -2px; /* se superpone al borde del contenedor */
+    font-size: 13px;
+    font-weight: 600;
+    color: #6c757d;
+    cursor: pointer;
+    transition: color 0.2s, border-color 0.2s;
+  }
+
+  .tab-btn.activa {
+    color: #007bff;
+    border-bottom-color: #007bff;
+  }
+
+  /* Columna modulo ocupa todo el ancho en mobile */
+  .columna-modulo {
+    padding: 0;
+    box-shadow: none;
+  }
+}

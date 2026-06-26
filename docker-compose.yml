@@ -1,0 +1,16 @@
+
+services:
+ db:
+   image: mysql:8.0
+   container_name: control_gastos_db
+   restart: always
+   environment:
+     MYSQL_ROOT_PASSWORD: root
+     MYSQL_DATABASE: control_gastos
+   ports:
+     - "3306:3306"
+   volumes:
+     - "mysql_data:/var/lib/msql"    
+
+volumes: 
+    mysql_data:

@@ -1,0 +1,54 @@
+.tarjeta-total-suscripciones {
+  background: #f8f9fa;
+  border-left: 5px solid #007bff; /* Azul para diferenciarlo del verde */
+  padding: 20px;
+  border-radius: 8px;
+  margin: 20px 0;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.tarjeta-total-suscripciones .monto-total-fijo {
+  margin: 0;
+  font-size: 28px;
+  color: #007bff;
+  font-weight: bold;
+}
+
+.tarjeta-total-suscripciones h3 {
+   margin: 0;
+  color: #6c757d;
+  font-weight: bold;
+  font-size: 16px;
+  text-transform: uppercase;
+}
+.formulario-carga {
+  margin: 20px 0;
+    padding: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.campo-form {
+  margin-bottom: 15px;
+}
+.campo-form label {
+  display: block;
+  margin-bottom: 5px;
+  text-align: left;
+}
+.campo-form input {
+  width: 100%;
+  padding: 8px;
+  box-sizing: border-box;
+}
+.error-texto {
+  color: red;
+  font-size: 12px;
+  display: block;
+  text-align: left;
+  margin-top: 4px;
+}
